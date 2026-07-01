@@ -1,0 +1,11 @@
+backend/bin/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+firmware/.pio/
+firmware/.vscode/
+firmware/.idea/
+firmware/*.log
+infra/mosquitto/data/
+infra/mosquitto/log/
